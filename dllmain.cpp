@@ -15,7 +15,7 @@
   - actually make the missing files functional
   - Use custom minhook, inline is dtc unless yk how to hide them(2.1.5.0.0+)
   - I hit the gym all chest no legs
-  - Please do not join the discord saying "BrOO its DETECTed" or "my ai WontT fix PLEAse helLP me DUuuDE"
+  - I won't help you fix it, don't ask
 */
 
 BOOL APIENTRY DllMain(HMODULE hModule, DWORD reason, LPVOID) {
